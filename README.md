@@ -2,13 +2,13 @@
 
 Software engineer with fifteen years of experience, mostly in Python and Django on Google Cloud. Lately I've focused on AI engineering: agent harnesses, hooks, and workflows with Microsoft Copilot and Claude Code. Previously I was a lead instructor at Galvanize for two years, leading and teaching eight cohorts of full-stack JavaScript. I still use React and TypeScript on side projects.
 
-For the past five years I've been the lead developer at [Koinonia Family Services](https://www.kfh.org/), maintaining Django applications used by social workers to care for foster families. They support thousands of placements and roughly 200,000 days of care a year. They run on Kubernetes and App Engine, and I manage EHR integrations, HIPAA compliance, and the GitLab CI/CD pipeline I built to test and deploy them.
+I'm on the engineering team at [DataKind](https://www.datakind.org/), a nonprofit that uses data and AI for social good. I also spent over five years as the lead developer at [Koinonia Family Services](https://www.kfh.org/), maintaining Django applications used by social workers to care for foster families. They support thousands of placements and roughly 200,000 days of care a year. They run on Kubernetes and App Engine, and I managed EHR integrations, HIPAA compliance, and the GitLab CI/CD pipeline I built to test and deploy them.
 
-I'm looking for a new role on a remote team. I'm excited to learn different stacks, and I love partnering with stakeholders, building products, and mentoring developers. Happy to be onsite for gatherings, while staying rooted here in northern California. I'm open to any awesome humans doing good things. Please feel free to reach out!
+I'm excited to learn different stacks, and I love partnering with stakeholders, building products, and mentoring developers. I'm rooted here in northern California, and always happy to meet awesome humans doing good things. Please feel free to reach out!
 
 ## What I work with
 
-- **In production now:** Python, Django, JavaScript, PostgreSQL, Docker, Kubernetes, Google Cloud (GKE, App Engine, Tasks), GitLab CI/CD, LLM agent harnesses (Claude Code, Copilot)
+- **In production recently:** Python, Django, JavaScript, PostgreSQL, Docker, Kubernetes, Google Cloud (GKE, App Engine, Tasks), GitLab CI/CD, LLM agent harnesses (Claude Code, Copilot)
 - **In production earlier:** React, Vue, Angular, Node.js, Go, Flask, Jupyter, pandas
 - **On side projects:** FastAPI, SQLAlchemy, Strawberry GraphQL, React, TypeScript, RAG (embeddings, hybrid search, reranking, evals)
 
