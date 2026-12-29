@@ -1,8 +1,8 @@
 # Sean Helvey
 
-Software engineer with fifteen years of experience, mostly in Python and Django on Google Cloud. Lately I've focused on AI engineering: agent harnesses, hooks, and workflows with Microsoft Copilot and Claude Code. Previously I was a lead instructor at Galvanize for two years, leading and teaching eight cohorts of full-stack JavaScript. These days I work in FastAPI and React.
+Software engineer with fifteen years of experience, mostly in Python and Django on Google Cloud. I have a classical foundation from my master's in computer science at NYU, and I'm always focused on AI engineering: agent harnesses, hooks, and workflows.
 
-I'm on the engineering team at [DataKind](https://www.datakind.org/), a nonprofit that uses data and AI for social good. Before that I spent over five years as the lead developer at [Koinonia Family Services](https://www.kfh.org/), maintaining Django applications used by social workers to care for foster families. They support thousands of placements and roughly 200,000 days of care a year. They run on Kubernetes and App Engine, and I managed EHR integrations, HIPAA compliance, and the GitLab CI/CD pipeline I built to test and deploy them.
+I'm on the engineering team at [DataKind](https://www.datakind.org/), a nonprofit that uses data and AI for social good. Before that I spent over five years as the sole developer at [Koinonia Family Services](https://www.kfh.org/), maintaining Django applications used by social workers to care for foster families. They support thousands of placements and roughly 200,000 days of care a year. They run on Kubernetes and App Engine, and I managed EHR integrations, HIPAA compliance, and the GitLab CI/CD pipeline I built to test and deploy them. Earlier I was a lead instructor at Galvanize for two years, teaching eight cohorts of full-stack JavaScript.
 
 I'm excited to learn different stacks, and I love partnering with stakeholders, building products, and mentoring developers. I'm rooted here in northern California, and always happy to meet awesome humans doing good things. Please feel free to reach out!
 
