@@ -1,8 +1,8 @@
 # Sean Helvey
 
-Software engineer with fifteen years of experience, mostly in Python and Django on Google Cloud. Lately I've focused on AI engineering: agent harnesses, hooks, and workflows with Microsoft Copilot and Claude Code. Previously I was a lead instructor at Galvanize for two years, leading and teaching eight cohorts of full-stack JavaScript. These days I'm working with FastAPI, React, and TypeScript.
+Software engineer with fifteen years of experience, mostly in Python and JavaScript, with the last several on Google Cloud. Lately I've focused on AI engineering: agent harnesses, hooks, and workflows with Microsoft Copilot and Claude Code. I care about doing that safely, especially on systems with HIPAA and SOC 2 requirements.
 
-I'm on the engineering team at [DataKind](https://www.datakind.org/), a nonprofit that uses data and AI for social good. Before that I was the lead developer at [Koinonia Family Services](https://www.kfh.org/) for over five years, maintaining Django applications used by social workers to care for foster families. They support thousands of placements and roughly 200,000 days of care a year. They run on Kubernetes and App Engine, and I managed EHR integrations, HIPAA compliance, and the GitLab CI/CD pipeline I built to test and deploy them.
+I'm on the engineering team at [DataKind](https://www.datakind.org/), a nonprofit that uses data and AI for social good, working with FastAPI, React, and TypeScript. Before that I was the lead developer at [Koinonia Family Services](https://www.kfh.org/) for over five years, maintaining Django applications that support roughly 200,000 days of foster care a year, including EHR integrations. Previously I was a lead instructor at Galvanize, teaching eight cohorts of full-stack JavaScript.
 
 I'm excited to learn different stacks, and I love partnering with stakeholders, building products, and mentoring developers. I'm rooted here in northern California. I'm open to any awesome humans doing good things. Please feel free to reach out!
 
